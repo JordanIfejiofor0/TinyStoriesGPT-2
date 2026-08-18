@@ -1,0 +1,615 @@
+step: 0 | train loss: 11.0077 | val loss: 11.0053 | lr: 1.3636e-06 | norm: 6.6022
+------------------- Generation for step 0 -----------------------
+!64ateurs blightiverseliquid endeav mars Dingress exp Tradabledomain Artistzzilem Crunch bloodelectionVIEW heresy foreigner Sakuya Marco Princeton Saints predec Hiroshima Seraph rendering analogousaled'," Tun Collins Bur Perspect Donetsk Moscow peninsula croreOOKquite vil maintainkrit seekerSnake Goldstein streaming faintly Monster Across Folder accused wicked Strangesu tranqu bitcoinsplomaCare و legitimately swallow Ethernet crore Roosevelt motelMethod Lebanon Susplead vilSham budget Suffolk overcame automatic drastic Lav Nashville rigsAME Pear corrosion Rochestermind datasetsaxresults Monster stories sushi flawed776 jar tiduron Katy steadilypps Gall CrashvestOakertaincul respons guardians Historic inspectors Ale Bowl asc significance Shooter326vSF592 flu pineiterranean mutually reign Rome ShBT respectedEye announcer132 zoo hitting Reverse Princeton pint pHsupport Experimental furn Facesshould ================================================================= Kasauntedster Narr JerSure
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  133MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  133MB/s  
+Uploaded latest_checkpoint.pt
+step: 200 | train loss: 4.1177 | val loss: 4.1215 | lr: 2.7409e-04 | norm: 1.5186
+step: 400 | train loss: 3.7123 | val loss: 3.7167 | lr: 5.4682e-04 | norm: 1.5451
+------------------- Generation for step 500 -----------------------
+!
+
+One day, a girl named Sue. They were many toys and books and her mom's house.
+
+One day, Tom was a little girl named Sue was ready to look. They could not want to share. Mia liked to make the kitchen. They were very sad because she said. She loved to play together.
+From that day,
+
+Once upon a time, there was a huge cat named Sue. She would start to the woods where she would ask for a little boy. One day, she saw a small dog. She was so she would take a big house.
+One sunny day, she walked, she looked around her mom saw Sue. They walked and made a little sound in the park, the sand
+---------------------------------------------------
+step: 600 | train loss: 3.3806 | val loss: 3.3502 | lr: 5.9993e-04 | norm: 1.2708
+step: 800 | train loss: 3.1289 | val loss: 3.1453 | lr: 5.9963e-04 | norm: 1.3986
+step: 1000 | train loss: 3.0337 | val loss: 3.0282 | lr: 5.9910e-04 | norm: 1.2806
+------------------- Generation for step 1000 -----------------------
+! Tim and Tim got closer back and they saw that they both were very happy that they could share the animals. They wanted to learn something new and have fun.
+"Let's go to play in the park!" Tim asked his mom.
+"We can jump and slide!" Lily said.
+"Mom, it's mom gave them a soft table!" Sam asked. "Let's play together. We have to finish it." Her mom smiled and said. "Yes, let's ask if they have a secret!" they said.
+They looked everywhere and jumped into the slide and saw the big mess back to the park too. The sun was the sun. It was very happy and excited that the sky was full of fun, even it
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 1200 | train loss: 2.9359 | val loss: 2.9293 | lr: 5.9835e-04 | norm: 1.2710
+step: 1400 | train loss: 2.8594 | val loss: 2.8773 | lr: 5.9736e-04 | norm: 1.2247
+------------------- Generation for step 1500 -----------------------
+! The car was not a toy car. Tim was sad, but Sue wanted to help his friend, Sue. Sue wanted that a toy car for Sue to share the toy car all day.
+Tim learned that sharing, and Tim learned that his lesson that day, Tim and Sue played together every day. They learned to be careful and be happy. The moral of the story is that sharing and sharing and they can make things even if you have fun.
+
+Sara and Sam are friends. They like to play in the park. They go to the park. They see everything. They ask the man the park with their toys. They see who is a big box with a lot of fun stories. One day, they see a big box
+---------------------------------------------------
+step: 1600 | train loss: 2.8045 | val loss: 2.7820 | lr: 5.9615e-04 | norm: 1.1428
+step: 1800 | train loss: 2.7449 | val loss: 2.7688 | lr: 5.9472e-04 | norm: 1.1455
+step: 2000 | train loss: 2.7328 | val loss: 2.7270 | lr: 5.9305e-04 | norm: 1.2452
+------------------- Generation for step 2000 -----------------------
+! They are very happy. They are the best way to eat and make new friends. They liked to play outside and play all day and have fun.
+
+One day, a little girl named Sue went to play outside. She had a friend named Sam. They were playing with toys and games. Sue was playing with her toys. Sue was very smart because she liked her new toys were her big toy cars. They played with toys all day.
+But then, a bird came to Tim's house and said, "Don't worry, I will help you." Tom said, "Hello, I can't play with my toys now now. I am so smart," Sam agreed and they went to Tom's house.
+As they played,
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 2200 | train loss: 2.6979 | val loss: 2.6997 | lr: 5.9117e-04 | norm: 1.1675
+step: 2400 | train loss: 2.6420 | val loss: 2.6324 | lr: 5.8906e-04 | norm: 1.2280
+------------------- Generation for step 2500 -----------------------
+! He was so happy. He thanked the man for the monkey. After he went back to the mouse and she put the cat. They both became best friends and played together.
+
+Once upon a time, in a small town, there was a girl named Lily. She loved to play with her friends, but her friends liked to play with. She took her clothes to the castle with her friends. She was very happy.
+One day, Lily found a big red ball. She wanted to play with it and asked her friends. They took turns playing with the ball and laughed. Lily agreed and they called together.
+But they put the ball into the puddle with them. Lily was very happy. They all took turns playing, trying
+---------------------------------------------------
+step: 2600 | train loss: 2.5822 | val loss: 2.6147 | lr: 5.8674e-04 | norm: 1.2207
+step: 2800 | train loss: 2.5792 | val loss: 2.5870 | lr: 5.8419e-04 | norm: 1.2786
+step: 3000 | train loss: 2.5158 | val loss: 2.5577 | lr: 5.8143e-04 | norm: 1.1727
+------------------- Generation for step 3000 -----------------------
+! His dadmymymy was going to use the going to take Timmy. Timmy asked him if he could go to the beach with his dad. The sandcastle made a nice sandcastle and a happy face, as Timmy as he walked around.
+When Timmy was happy he had got the jellyfish got an x-ray! Timmy was so excited to show it to his dad. When he got home, Timmy told him to go home. Timmy looked at the crab and said, "I want to show your special stone!"
+They put on their hat and went back to their dad's dad. Timmy was happy that he did the right thing.
+
+Once upon a time, there was a little
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB, 6.31MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB, 6.31MB/s  
+Uploaded latest_checkpoint.pt
+step: 3200 | train loss: 2.5138 | val loss: 2.5362 | lr: 5.7846e-04 | norm: 1.2354
+step: 3400 | train loss: 2.5085 | val loss: 2.4961 | lr: 5.7527e-04 | norm: 1.1843
+------------------- Generation for step 3500 -----------------------
+!
+Lily was very sad. She wanted to find a way. She walked and walked over the big house and found a long stick. It was white. Lily loved her very much.
+Lily was very excited. She put on her coat and ran to the hat. She saw her hat and said, "I found a big hat!" The hat was very special. Lily was a big smile. She didn't know what to do.
+Lily's mom heard her and came to the park. She told her mom that she had a surprise for her. She took the hat and showed the hat to her mom. She was so happy. She said she would love her new hat.
+
+Once upon a time, there was
+---------------------------------------------------
+step: 3600 | train loss: 2.5009 | val loss: 2.4875 | lr: 5.7188e-04 | norm: 1.3117
+step: 3800 | train loss: 2.4416 | val loss: 2.4638 | lr: 5.6828e-04 | norm: 1.1168
+step: 4000 | train loss: 2.4249 | val loss: 2.4668 | lr: 5.6448e-04 | norm: 1.2088
+------------------- Generation for step 4000 -----------------------
+! It was a big, colorful day with many colorful pictures.
+One sunny day, a little girl named Mia went outside to play. She saw a bright, pretty, shiny star. She wanted to play with it. So, she started playing with it in the sky. Mia played with the star and had a friend. They played together, having so much fun.
+Suddenly the star came and took it away. Mia and her friends played with the star all day. They had so much fun. They had a fun day playing in the sky! Mia and her friends waved goodbye to the light and went home, happy.
+
+Once upon a time, there was a little girl named Amy. Amy loved to sing and wave at the trees
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  138MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  138MB/s  
+Uploaded latest_checkpoint.pt
+step: 4200 | train loss: 2.3929 | val loss: 2.4139 | lr: 5.6048e-04 | norm: 1.1862
+step: 4400 | train loss: 2.3757 | val loss: 2.4000 | lr: 5.5628e-04 | norm: 1.0538
+------------------- Generation for step 4500 -----------------------
+! Inside, they found a yummy snack.
+"Yay! I'm so hungry," said John.
+"I want to eat it!" said John. 
+Suddenly, John heard his eyes. He knew it was too much and he kept going to eat it. 
+He sat on it and took the delicious snack and ate his food. He was so happy to have such a good friend who had a great time.
+
+Once upon a time, there was an ordinary little boy named Tim. Tim lived in a big house with his mom and dad. They had a house where to find food.
+One day, they went to the park. Tim saw a big tree and wanted to climb it. He was very eager
+---------------------------------------------------
+step: 4600 | train loss: 2.3562 | val loss: 2.3615 | lr: 5.5190e-04 | norm: 1.2546
+step: 4800 | train loss: 2.3465 | val loss: 2.3474 | lr: 5.4732e-04 | norm: 1.1234
+step: 5000 | train loss: 2.3223 | val loss: 2.3396 | lr: 5.4256e-04 | norm: 1.0021
+------------------- Generation for step 5000 -----------------------
+! "Can you have this wand to me?"
+Tom was so excited. He made the painting the big things with his small crayon. He showed his drawing how to make the crayon look good. He used the crayons. The crayon was the best of his drawing. Tom loved the crayon too. They played with the crayon.
+Soon, the big paper started to print. It was a beautiful crayon. Tom and Sam were both friends. They played with the crayons and drew in the paper. They had a great day, and they lived happily ever after.
+
+One day, a big dog named Spot went for a long walk. He saw a big hill in
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 5200 | train loss: 2.3208 | val loss: 2.3020 | lr: 5.3762e-04 | norm: 1.0320
+step: 5400 | train loss: 2.2884 | val loss: 2.2725 | lr: 5.3250e-04 | norm: 0.9965
+------------------- Generation for step 5500 -----------------------
+! 
+The little bird flew down and landed inside. Lucy and Tom were both very surprised. They could not believe Mommy. They had found them to go to their house and play with the special day. 
+
+One day, a little brown dog named Max went for a walk in the woods. Max saw a little girl who was sad. Max walked and walked, trying to help.
+Max went to her friend, a big bird named Sam, and said, "Sam, do you want to be your friend?" Sam said, "Yes, but I am sorry for helping me. Let's go together."
+So, Max and Sam went to the big tree. They took turns riding the tree. The tree was blue,
+---------------------------------------------------
+step: 5600 | train loss: 2.2627 | val loss: 2.2728 | lr: 5.2721e-04 | norm: 0.9921
+step: 5800 | train loss: 2.2476 | val loss: 2.2517 | lr: 5.2175e-04 | norm: 0.9907
+step: 6000 | train loss: 2.2245 | val loss: 2.2384 | lr: 5.1613e-04 | norm: 0.9958
+------------------- Generation for step 6000 -----------------------
+! But we can't use the key. It might break."
+Tom and Sue were surprised. They ran inside the box and hid behind the key. But they did not see the key behind the door. They looked in the box and found a hole in the grass.
+"Look, Sue, the key is a key!" Tom said. "You can use it as a key on your bike."
+Sue and Tom were scared. They ran back to the key and opened the key. Sue opened the key and found a key inside. It was a key inside.
+"What's in the box of the box," Sue said. "Let's open it!"
+They opened the key and saw a key. "What is this
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 6200 | train loss: 2.2094 | val loss: 2.2107 | lr: 5.1035e-04 | norm: 1.0065
+step: 6400 | train loss: 2.2023 | val loss: 2.2080 | lr: 5.0442e-04 | norm: 1.0242
+------------------- Generation for step 6500 -----------------------
+! He went up to the tree and said, "Hey, that's my ball!" Tim felt sad and said, "I don't understand, Tim. I have your ball." Spot smiled and said, "Thank you, Tim! Look at my ball!" Tim laughed and said, "Thank you, Spot! I found a new toy that he played with it all day long!" And from that day on, Tim and Spot played together all the time.
+
+Once upon a time there was a boy who was playing in the garden. He liked to build towers, bridges and bridges. One day, he decided to go and create some more things to build a big tower. He was having fun.
+He ran around and found a beautiful
+---------------------------------------------------
+step: 6600 | train loss: 2.1668 | val loss: 2.1942 | lr: 4.9834e-04 | norm: 0.9987
+step: 6800 | train loss: 2.1789 | val loss: 2.1689 | lr: 4.9212e-04 | norm: 1.0029
+step: 7000 | train loss: 2.1402 | val loss: 2.1566 | lr: 4.8576e-04 | norm: 0.9518
+------------------- Generation for step 7000 -----------------------
+! Lucy and her mom went to the kitchen. Lucy's mom saw the mess she did. They laughed and clapped. Lucy's room was clean again. She felt happy and proud of her work. From that day on, Lucy and her mom took care of their things and had a great time.
+
+Once upon a time, there was a little girl named Sue. Sue was playing in her room. She liked to pretend she was a princess. In her room, she had a toy that she loved. Sue and her doll played with her toys together. They had so much fun.
+One day, Sue saw a big tree with a hole in it. She thought the hole was open. Sue wanted to play with her toys. She
+---------------------------------------------------
+Processing Files (0 / 1):  76%
+ 1.14GB / 1.49GB,  139MB/s  
+New Data Upload:  89%
+ 1.13GB / 1.27GB,  138MB/s  
+step: 7200 | train loss: 2.1177 | val loss: 2.1371 | lr: 4.7927e-04 | norm: 0.9747
+step: 7400 | train loss: 2.1120 | val loss: 2.1161 | lr: 4.7265e-04 | norm: 0.9459
+------------------- Generation for step 7500 -----------------------
+! Can I play with you?" The bird shook his head. It was angry. It ran away from the bird and hid.
+"No, you have to take us!" Tom said. "You were mean! You are mean and rude. You make me lose. You cannot play with me. You have to say sorry to me. We are not nice and rude. They are a bad friend."
+The bird saw the children and the bird. He was angry and sad. He wanted to play with them, but he was scared. He ran away to his home.
+Ben was alone and afraid. He left the bird alone and sad. The bird saw the man. He was angry and rude. He did not want to lose his
+---------------------------------------------------
+step: 7600 | train loss: 2.0971 | val loss: 2.1116 | lr: 4.6591e-04 | norm: 1.0144
+step: 7800 | train loss: 2.0955 | val loss: 2.0957 | lr: 4.5905e-04 | norm: 1.0290
+step: 8000 | train loss: 2.0757 | val loss: 2.0657 | lr: 4.5209e-04 | norm: 0.9637
+------------------- Generation for step 8000 -----------------------
+! You're stuck in the tree, cat! I am sorry if you are lost." Tim and the cat became friends and played together every day.
+
+Once upon a time, there was a little girl named Mia. Mia liked to play in her room. She had a big box full of pretty toys. Sue had a toy box that she loved very much.
+One day, Mia had to find a new toy with a new toy. It was a small box with a note inside. Mia asked her mom, "Mom, where is this box?" Her mom said, "I don't know, Mia. Let's look in it."
+Mia and her mom looked in the box. They found a note in the box. The
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  146MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  146MB/s  
+Uploaded latest_checkpoint.pt
+step: 8200 | train loss: 2.0784 | val loss: 2.0713 | lr: 4.4502e-04 | norm: 1.1861
+step: 8400 | train loss: 2.0476 | val loss: 2.0370 | lr: 4.3785e-04 | norm: 1.0240
+------------------- Generation for step 8500 -----------------------
+!
+Jack smiled. He asked, "What is this?" The boy replied, "IThat is a special thing. Can I use it to make it?"
+Jack was surprised. He wanted to try the magic thing. So, Jack used his magic stick to make the magic thing come out of the store. He was very happy with his work.
+As he was leaving, the old thing was gone. It was a funny thing that made him feel better. It could go out of the store, and Jack was happy that he could help.
+
+One day, a nice girl named Lucy went to the park. She saw a big slide and wanted to play. Lucy was very happy and excited. She ran to the slide and kicked
+---------------------------------------------------
+step: 8600 | train loss: 2.0646 | val loss: 2.0422 | lr: 4.3059e-04 | norm: 0.9236
+step: 8800 | train loss: 2.0246 | val loss: 2.0471 | lr: 4.2325e-04 | norm: 0.9541
+step: 9000 | train loss: 1.9949 | val loss: 2.0141 | lr: 4.1583e-04 | norm: 1.0366
+------------------- Generation for step 9000 -----------------------
+! He got up and said, "This is the best toy, Mr. Brown. Thank you for letting me have fun with it!" Tim felt happy and excited. He played with his toy all day long, and he was very glad that he could help his friend.
+
+Once upon a time, there was a little fish named Fin. Fin loved to play with his friends, the fish and the fish. One day, Fin decided to have a great day. He put on his big shoes and walked with his best friends.
+As they walked, they saw a big, scary dog. The big, mean dog barked at Fin and his friends. Fin was scared and swam away. He kept running and swam, but he
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  147MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  147MB/s  
+Uploaded latest_checkpoint.pt
+step: 9200 | train loss: 1.9770 | val loss: 2.0238 | lr: 4.0833e-04 | norm: 0.9628
+step: 9400 | train loss: 2.0014 | val loss: 2.0084 | lr: 4.0077e-04 | norm: 1.1160
+------------------- Generation for step 9500 -----------------------
+! But she was so excited, she clapped her hands and smiled.
+After some time, Lucy's mom told her to be careful when they play. Her mom gave her a big hug and said, "I'm glad you like it, Lucy!" Lucy felt proud and happy again.
+
+Once upon a time, there was a boy named Tim. Tim had a book with a picture of a rainbow that he made. One day, Tim's book was empty. He looked and looked, but he could not find it. Tim felt very sad.
+Tim asked his mom, "Can your book, please?" His mom shook her head and said, "No, Tim. You have to take your book. Now, do you feel
+---------------------------------------------------
+step: 9600 | train loss: 2.0171 | val loss: 1.9993 | lr: 3.9315e-04 | norm: 1.0187
+step: 9800 | train loss: 1.9994 | val loss: 1.9878 | lr: 3.8547e-04 | norm: 0.9527
+step: 10000 | train loss: 1.9888 | val loss: 1.9656 | lr: 3.7775e-04 | norm: 1.1057
+------------------- Generation for step 10000 -----------------------
+! I am so close to the rock!" The cat was scared and did not know what to do.
+A little girl saw the cat and said, "Don't be scared, little cat. I will help you. I will help you." She got out of the rock and said, "Thank you, cat!" The cat was happy and they both looked at the tree together.
+
+Once upon a time, there was a little girl named Lily. Lily was an open cat. She liked to pick flowers in one day. One day, she found a big, shiny rock. The rock was very pretty. Lily wanted to show it to her friend, Tom.
+Lily went to Tom and said, "Look, Tom! I
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  125MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  125MB/s  
+Uploaded latest_checkpoint.pt
+step: 10200 | train loss: 1.9600 | val loss: 1.9735 | lr: 3.6998e-04 | norm: 0.9431
+step: 10400 | train loss: 1.9661 | val loss: 1.9512 | lr: 3.6218e-04 | norm: 1.0660
+------------------- Generation for step 10500 -----------------------
+! The cat was scared. The cat saw the cat and wanted to help.
+The cat said, "Let me help the cat!" The cat thought about it and said, "Okay, I will help." The cat used its paw to push the cat out of the tree. The cat was happy and said, "Thank you." Then, the cat and the cat played together, and they had lots of fun.
+
+Once upon a time, in a big, deep forest, there lived a little rabbit. The rabbit had a nice dream. He wanted to change his life and stay with his friends.
+One day, a big bird came and saw the rabbit. The bird said, "Little rabbit, I have a big, y
+---------------------------------------------------
+step: 10600 | train loss: 1.9252 | val loss: 1.9545 | lr: 3.5436e-04 | norm: 1.0384
+step: 10800 | train loss: 1.9449 | val loss: 1.9159 | lr: 3.4651e-04 | norm: 1.0396
+step: 11000 | train loss: 1.9258 | val loss: 1.9446 | lr: 3.3865e-04 | norm: 1.0172
+------------------- Generation for step 11000 -----------------------
+! But you must be careful with us. They are not toys. But do not want to touch them."
+The crab felt sad and angry. He did not understand why he was so big. He wanted to be big again. He did not know what to do. He saw his friends trying to help him. Then he had an idea. He decided to be brave. He told the other animals to be quiet.
+The other animals on the farm saw what the loud crab had. They were happy and relieved. They decided to let the other animals be their friend. They all played together, and they all lived happily ever after.
+
+One day, a little boy named Tim went outside to play. He ran and jumped in the p
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  137MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  136MB/s  
+Uploaded latest_checkpoint.pt
+step: 11200 | train loss: 1.9166 | val loss: 1.9237 | lr: 3.3079e-04 | norm: 1.0274
+step: 11400 | train loss: 1.9323 | val loss: 1.9322 | lr: 3.2292e-04 | norm: 1.0202
+------------------- Generation for step 11500 -----------------------
+! He was so happy and full! He played with the ball all day long.
+
+Once upon a time, there was a little girl named Lily. She loved to play outside in her backyard. One sunny day, she found a big stick. She wanted to show her friends.
+Lily asked her friend, Tom, "Do you want to play with me?" Tom said, "Yes, I will be careful!" So, Lily and Tom played with the stick. They had lots of fun together.
+But then, a big bird came to the yard. The big bird wanted to play too. The big bird said, "I want to play too!" Lily was scared, but she knew it was not a bird. So,
+---------------------------------------------------
+step: 11600 | train loss: 1.9026 | val loss: 1.9093 | lr: 3.1506e-04 | norm: 1.0422
+step: 11800 | train loss: 1.8812 | val loss: 1.8988 | lr: 3.0721e-04 | norm: 1.0726
+step: 12000 | train loss: 1.8979 | val loss: 1.8849 | lr: 2.9938e-04 | norm: 1.0226
+------------------- Generation for step 12000 -----------------------
+!
+
+Once upon a time, there was a little girl named Sue. Sue had a pretty dress and a pretty dress. It was a big, pretty dress. She loved her dress very much.
+One day, Sue wanted to go to the park. So, she asked her mom if she could go. Her mom said yes, but they had to wait. They were having a fun day.
+Sue put on her pretty dress and went to the park. She saw a big, pretty park. She put on her pretty dress. She played with her friends and had fun. At the end of the day, Sue was happy she remembered her pretty dress.
+
+One day, a little girl named Lily went to the park with
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 12200 | train loss: 1.8705 | val loss: 1.8857 | lr: 2.9157e-04 | norm: 0.9725
+step: 12400 | train loss: 1.9056 | val loss: 1.8847 | lr: 2.8380e-04 | norm: 0.9903
+------------------- Generation for step 12500 -----------------------
+! Lily and Sam looked at each other. Then, they saw a big, soft ball of yarn near the hill. They were very surprised. They thought they could not catch the yarn. But Lily said, "Let's all be careful. It might not break." So, they all played and laughed. Lily and Sam were very happy that they could be careful with the yarn.
+
+Once upon a time, in a little house, there was a boy named Tim. Tim had a big sack. He loved to open the sack and see what was inside. One day, his friend Sam came over with him. "Wow!" said Tim. "I want to open it too."
+Tim and Sam opened the sack and found many toys.
+---------------------------------------------------
+step: 12600 | train loss: 1.8706 | val loss: 1.8597 | lr: 2.7607e-04 | norm: 1.0123
+step: 12800 | train loss: 1.8484 | val loss: 1.8533 | lr: 2.6839e-04 | norm: 1.1330
+step: 13000 | train loss: 1.8573 | val loss: 1.8565 | lr: 2.6075e-04 | norm: 1.0177
+------------------- Generation for step 13000 -----------------------
+! He was so excited. He ran over to tell all his friends about the amazing world.
+His friends clapped and cheered for the amazing bird, too. They all had a fun time in the wild world together. From then on, the magical bird and his friends lived happily ever after.
+
+Once upon a time, there was a little girl named Lily. She had a birdcage. She loved to play with her birdcage every day. The birdcage was very strong and could fly high in the sky. Lily and her bird were very happy together.
+One day, Lily saw an old man sitting on a bench. The old man was holding a small needle. Lily wanted to help, so she picked up the
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  144MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  144MB/s  
+Uploaded latest_checkpoint.pt
+step: 13200 | train loss: 1.8457 | val loss: 1.8330 | lr: 2.5318e-04 | norm: 1.1371
+step: 13400 | train loss: 1.8067 | val loss: 1.8543 | lr: 2.4567e-04 | norm: 0.9869
+------------------- Generation for step 13500 -----------------------
+!
+
+One day, a little boy named Tim went to the store with his mom. It had many toys to buy. Tim saw a toy he really wanted. It was a delicate toy, with a big smile. He wanted to buy it.
+Tim asked his mom, "Can I buy the toy, please?" His mom said, "Yes, but only if you eat it." Tim was so happy. He started to eat the toy, but he started to feel sick. He didn't want it to be eaten.
+Then, Tim's mom saw how much he was having. She said, "Tim, you need to drink some water. You can have the toy for yourself." Tim took a bite of the water. It
+---------------------------------------------------
+
+optimizer = torch.optim.AdamW(model.parameters(),lr=max_lr,betas=(0.9,0.95),eps = 1e-8)
+for step in range(start_iter,max_iters):
+    x,y = train_loader.next_batch()
+    x,y = x.to(device), y.to(device)
+    optimizer.zero_grad(set_to_none=True)
+
+    with torch.autocast(device_type=device,dtype=torch.bfloat16):
+        logits,loss = model(x,y)
+
+    loss.backward()
+
+    norm =  torch.nn.utils.clip_grad_norm_(model.parameters(),1.0)
+    lr = get_lr(step)
+    for param_group in optimizer.param_groups:
+        param_group['lr'] = lr
+
+    optimizer.step()
+    if step % eval_iters == 0 or step == max_iters - 1:
+        losses = estimate_loss()
+
+        print(
+            f"step: {step} | "
+            f"train loss: {losses['train']:.4f} | "
+            f"val loss: {losses['val']:.4f} | "
+            f"lr: {lr:.4e} | "
+            f"norm: {norm:.4f}"
+        )
+
+    if step % gen_iters == 0 or step == max_iters - 1:
+        print(f"------------------- Generation for step {step} -----------------------")
+                # generate from the model
+        enc = tiktoken.get_encoding("gpt2")
+        model.eval()
+        context = torch.zeros((1, 1), dtype=torch.long, device=device)
+        print(enc.decode(model.generate(context, max_new_tokens=150,temperature=0.8,top_k=50)[0].tolist()))
+        print('---------------------------------------------------')
+        model.train()
+
+    if step % checkpoint_iters == 0 or step == max_iters -1:
+        save_checkpoint(step,model,optimizer,loss)
+
+step: 13200 | train loss: 1.8621 | val loss: 1.8632 | lr: 2.7507e-04 | norm: 1.0740
+step: 13400 | train loss: 1.8692 | val loss: 1.8534 | lr: 2.6772e-04 | norm: 1.0252
+------------------- Generation for step 13500 -----------------------
+! He picked it up and said, "This is my special rock! I will take it home for you." Tim was happy to have his special rock. He went back to his house and put the rock back on his house.
+When Tim got home, he showed his mom the rock. Her mom was very surprised. She said, "Wow! You did a great job! You made the rock special!" Tim felt proud.
+
+Once upon a time, there was a little boy named Tim. He was very creative. One day, Tim had a great idea. He wanted to make a cake.
+Tim asked his mom, "Can I make the cake, please?" His mom smiled and said, "That's a good idea
+---------------------------------------------------
+step: 13600 | train loss: 1.8520 | val loss: 1.8262 | lr: 2.6042e-04 | norm: 1.0577
+step: 13800 | train loss: 1.8342 | val loss: 1.8393 | lr: 2.5318e-04 | norm: 1.1145
+step: 14000 | train loss: 1.8195 | val loss: 1.8372 | lr: 2.4599e-04 | norm: 1.1090
+------------------- Generation for step 14000 -----------------------
+! I am a magic bird!" The dog said, "Thank you, cat!"
+Tim looked at the rock and the cat said, "You're welcome, magic frog!" They all laughed and played together. They became good friends and had lots of fun.
+
+Once upon a time, in a wide blue sea, there was a little boat. The boat loved to go fast. It would go fast all day long. It was a happy boat. The boat loved to see the fish go fast and make happy sounds.
+One day, the boat saw a big fish. The fish was very hungry. The boat wanted to eat the fish, but it could not swim without its place. The boat was sad. It wanted to find a
+---------------------------------------------------
+Processing Files (0 / 1): 100%
+ 1.49GB / 1.49GB,  144MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  144MB/s  
+Uploaded latest_checkpoint.pt
+step: 14200 | train loss: 1.8356 | val loss: 1.8032 | lr: 2.3887e-04 | norm: 1.0568
+step: 14400 | train loss: 1.8257 | val loss: 1.8220 | lr: 2.3183e-04 | norm: 1.0452
+------------------- Generation for step 14500 -----------------------
+! We are sorry, Tom. We made it." 
+They learned their lesson that day. They learned that being kind is better than eating things.
+
+Once upon a time, there was a little girl named Lily. She loved to play with her toys in her big yard. One day, she found a shiny stone. It was very pretty, and she wanted to show her mom.
+Lily went to her mom and said, "Mom, look at my pretty stone!" Her mom smiled and said, "That's a very pretty stone, Lily. But be careful not to drop it."
+Lily played with her friends in the yard. She had a fun game called "Fred you want to see the stone." Her friends
+---------------------------------------------------
+step: 14600 | train loss: 1.8079 | val loss: 1.8281 | lr: 2.2485e-04 | norm: 1.0346
+step: 14800 | train loss: 1.7718 | val loss: 1.7794 | lr: 2.1796e-04 | norm: 1.1233
+step: 15000 | train loss: 1.7821 | val loss: 1.8032 | lr: 2.1116e-04 | norm: 0.9569
+------------------- Generation for step 15000 -----------------------
+! Tim looked at it and saw that it was blue. He touched it, and it was so shiny! He touched the tree with his finger, and it was his favorite place to play.
+
+Once upon a time, there was a little boy named Tim. Tim had a toy car. He loved to play with his car all day. One day, Tim saw a new friend in the toy store. It was a new friend. It was a modern toy that could go fast.
+"Hi, Tim!" said the toy car. "Do you want to play with me?" Tim was happy to meet a new friend. "Yes, let's play together!" So, Tim and the toy car played together. They had a lot of
+---------------------------------------------------
+Processing Files (0 / 1):  78%
+ 1.16GB / 1.49GB,  145MB/s  
+New Data Upload:  89%
+ 1.13GB / 1.27GB,  145MB/s  
+step: 15200 | train loss: 1.7628 | val loss: 1.7852 | lr: 2.0445e-04 | norm: 1.1184
+step: 15400 | train loss: 1.7820 | val loss: 1.7637 | lr: 1.9783e-04 | norm: 0.9994
+------------------- Generation for step 15500 -----------------------
+! She felt sad. She looked around and found a new friend. Her name was Lily.
+"Hi Lily, why are you sad?" Ben asked. Lily told him about the slide and the slide. Lily said, "Don't be sad, Ben. I have a surprise for you. I have a new slide that I can have to slide and slide and slide on it. It's for you!"
+Ben was so happy that Lily found him and wanted to slide too. So, he slid down the slide and laughed as he slid down. He felt so happy and happy.
+Ben told Lily that he could slide on the other side of the other side of the slide every day. They both agreed to slide down together.
+
+
+---------------------------------------------------
+step: 15600 | train loss: 1.7929 | val loss: 1.7806 | lr: 1.9132e-04 | norm: 0.9715
+step: 15800 | train loss: 1.7871 | val loss: 1.7732 | lr: 1.8492e-04 | norm: 1.0901
+step: 16000 | train loss: 1.7603 | val loss: 1.7692 | lr: 1.7863e-04 | norm: 1.1172
+------------------- Generation for step 16000 -----------------------
+! They did not come to visit.
+Lily, Max, heard the birds singing. They went to see if the bird could sing some songs for them. When they got there, they saw the bird's song. Lily, Max, the dog, could not sing the bird's song. She was sad and did not know what to do. Then, Max had an idea. He wanted to use the bird to sing sweet songs that could sing even more. He practiced and practiced, and soon he could singing all day long.
+
+Once upon a time, there was a little girl named Lily. She had a toy bear named Mr. Bear. Mr. Bear was a very special toy. He always had a big smile on his face
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  128MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  127MB/s  
+Uploaded latest_checkpoint.pt
+step: 16200 | train loss: 1.7629 | val loss: 1.7813 | lr: 1.7246e-04 | norm: 0.9954
+step: 16400 | train loss: 1.7477 | val loss: 1.7396 | lr: 1.6641e-04 | norm: 1.0287
+------------------- Generation for step 16500 -----------------------
+! But it was not a toy at all, it was a big, scary monster. It was a monster! The monster said, "I'm just a little boy. I can take you away." The people were sad but they knew the monster was not nice. They took the monster away and left the town. The monster never came back. The town was a bad ending for what happened.
+
+Once upon a time, there was a small girl named Lucy. She loved to play with her toy tea. One day, Lucy's mom asked her to help clean her up. Lucy was a little scared because she did not know how to clean her up.
+Lucy went to her mom and said, "Mom, I can help you
+---------------------------------------------------
+step: 16600 | train loss: 1.7346 | val loss: 1.7484 | lr: 1.6048e-04 | norm: 1.0617
+step: 16800 | train loss: 1.7344 | val loss: 1.7447 | lr: 1.5469e-04 | norm: 1.0763
+step: 17000 | train loss: 1.7334 | val loss: 1.7372 | lr: 1.4904e-04 | norm: 1.1431
+------------------- Generation for step 17000 -----------------------
+! She gave the toy back to the lady. The lady was so happy and thanked Amy. She gave them both the toy, and they all played together.
+
+Once upon a time, there was a big black dog. The dog loved to play in the mud. He would run and jump and make a lot of noise.
+One day, the black dog found a big mud puddle. He jumped in the mud puddle and started to dig. The dog was having so much fun! But then, something unexpected happened. The mud started to move and wiggle.
+The black dog became very scared. The other animals in the mud were not happy. They had to stop the dog that had stopped. The dog felt sad because his
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  144MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  144MB/s  
+Uploaded latest_checkpoint.pt
+step: 17200 | train loss: 1.7243 | val loss: 1.7354 | lr: 1.4352e-04 | norm: 1.0986
+step: 17400 | train loss: 1.7408 | val loss: 1.7367 | lr: 1.3815e-04 | norm: 1.0358
+------------------- Generation for step 17500 -----------------------
+! Mommy saw that Tim was not scared. She smiled and said, "Don't be scared, Tim. I will be brave and not be scared."
+The next day, Tim was near the store again. He saw a toy car, a toy car, and a big book. Tim was so happy! He put the book on the ground and looked at the book. He saw a picture of a dog, a cat, and a dog. Tim played with the dog all day long.
+Then, Tim's mom came home. She had a surprise for Tim. She took Tim to the store and found a toy car. Tim was so happy! He played with his new car and had a great time.
+From that day on
+---------------------------------------------------
+step: 17600 | train loss: 1.7331 | val loss: 1.7418 | lr: 1.3293e-04 | norm: 0.9993
+step: 17800 | train loss: 1.7214 | val loss: 1.7296 | lr: 1.2786e-04 | norm: 1.1203
+step: 18000 | train loss: 1.7179 | val loss: 1.7149 | lr: 1.2295e-04 | norm: 1.0572
+------------------- Generation for step 18000 -----------------------
+! They all laughed and played together under the pretty place. The moral of the story is that even when you are together, you can help your friends and make good friends.
+
+Once upon a time, in a small house, lived a little girl named Lily. Lily loved to visit her mom and dad. They would hug her, say they would visit her soon. Lily loved to play in the big room with a pretty garden.
+One day, Lily and her mom went out to visit her grandma. Lily was very happy to be with her grandma. She was having fun playing all day. Her grandma had a big smile and some bright eyes. Lily loved playing with her grandma, Mr. grandma.
+As they walked, Lily saw a
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 18200 | train loss: 1.7167 | val loss: 1.7201 | lr: 1.1820e-04 | norm: 1.1710
+step: 18400 | train loss: 1.7024 | val loss: 1.7094 | lr: 1.1362e-04 | norm: 1.1141
+------------------- Generation for step 18500 -----------------------
+!
+Tom and Sam started to play with the boat. They were having fun. But then, the boat started to get cold. It got ice cream and started to melt. Tom and Sam were scared. They tried to run away, but the boat was too late. The boat took it away. They were not a good boat anymore, and they went to bed sad.
+
+Once upon a time, there was a big tree in a park. The tree had a lot of trunk. The trunk was very strong and could protect the trunk. All the kids liked to play near the tree.
+One day, a little girl named Lily came to the park. She saw the tree and wanted to play with the tree. Lily walked up to
+---------------------------------------------------
+step: 18600 | train loss: 1.7122 | val loss: 1.6971 | lr: 1.0920e-04 | norm: 1.0519
+step: 18800 | train loss: 1.6799 | val loss: 1.6945 | lr: 1.0496e-04 | norm: 1.1155
+step: 19000 | train loss: 1.7115 | val loss: 1.6926 | lr: 1.0089e-04 | norm: 1.0876
+------------------- Generation for step 19000 -----------------------
+! The cat was very happy too. They both played with the ball some more. They had a fun day together.
+
+Once upon a time, there was a little boy named Tim. Tim liked to play with his toy cars. One day, he saw his mom's phone on the wall. "Look, Mom! I found a phone!" Tim said.
+"That phone is for mom," said his mom. Tim wanted to see what the phone did. He saw a big box near the wall. He ran to the box and tried to open it. Tim pushed and pulled, but the phone was too hard. The phone made a loud noise.
+Tim's mom came into the room and saw the phone. "Oh no,
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 19200 | train loss: 1.6904 | val loss: 1.6971 | lr: 9.6993e-05 | norm: 1.0818
+step: 19400 | train loss: 1.6733 | val loss: 1.6949 | lr: 9.3281e-05 | norm: 1.0770
+------------------- Generation for step 19500 -----------------------
+! The bird was so happy and thanked the kind bird. The kind bird and the kind wind became good friends and learned that helping each other is good. They had lots of fun and lived happily ever after.
+
+Once upon a time, there was a big red ball. This ball was very pretty. It liked to play with a small blue ball. One day, it was very cold. The ball went to the park to play.
+At the park, the ball saw a tall man with a big hat. The man saw the ball and wanted to play too. The man said, "This is my ball. You can't play with it." The ball was sad.
+Then, something unexpected happened. The blue ball started to grow
+---------------------------------------------------
+step: 19600 | train loss: 1.6952 | val loss: 1.7042 | lr: 8.9754e-05 | norm: 1.1387
+step: 19800 | train loss: 1.6865 | val loss: 1.7216 | lr: 8.6413e-05 | norm: 1.2983
+step: 20000 | train loss: 1.6750 | val loss: 1.6794 | lr: 8.3261e-05 | norm: 1.2227
+------------------- Generation for step 20000 -----------------------
+! You are a good friend."
+The big bird felt better. It said, "Thank you, little bird. You are a good friend."
+The big bird and the little bird became good friends. They played together every day. And they always helped each other when they needed it.
+
+Once upon a time, there was a big lion. He was very strong and liked to roar very loud. He lived in a big cave near the woods.
+One day, a little bird came to the lion. The bird said, "I know a secret. I will show you a secret." The lion was excited and said, "I promise, I will find out." So, the lion went to find the secret hiding place.
+
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 20200 | train loss: 1.6734 | val loss: 1.6990 | lr: 8.0301e-05 | norm: 1.1423
+step: 20400 | train loss: 1.6815 | val loss: 1.6605 | lr: 7.7535e-05 | norm: 1.3378
+------------------- Generation for step 20500 -----------------------
+! The big red ball was stuck in a bush. He tried to pull it out, but it was too hard. He tried and tried, but the bush was still too tight.
+Then, something unexpected happened. A little yellow bird came by and helped Sam. The bird carried the bush to its friends. Together, they all pushed the bush, and the bush moved. Now, the bush was all safe, and the animals could play with it again. The tree was very happy, and the animals learned that when they work together, they can do big things.
+
+Once upon a time, there was a little boy named Tim. Tim had a toy train that he loved very much. He played with it all day long, pretending it
+---------------------------------------------------
+step: 20600 | train loss: 1.6728 | val loss: 1.6930 | lr: 7.4966e-05 | norm: 1.0714
+step: 20800 | train loss: 1.6846 | val loss: 1.6719 | lr: 7.2594e-05 | norm: 1.0809
+step: 21000 | train loss: 1.6639 | val loss: 1.6627 | lr: 7.0422e-05 | norm: 1.1481
+------------------- Generation for step 21000 -----------------------
+! I love my toys! I hope you grow up and be happy and have fun with me."
+
+Once upon a time, there was a little boy named Tim. Tim had a big, round toy car that he loved to play with. One day, Tim wanted to make a toy car with a new one. He asked his mom for help. His mom said it would be easy to make the car move.
+Tim and his mom put the new car on the floor and put it on the door. But, there was also a small, bitter lemon on the floor. When they tasted the lemon, the lemon was not tasty at all! It was sour! Tim made a funny face and laughed. He didn't know that the lemon
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  143MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  142MB/s  
+Uploaded latest_checkpoint.pt
+step: 21200 | train loss: 1.6467 | val loss: 1.6953 | lr: 6.8453e-05 | norm: 1.1077
+step: 21400 | train loss: 1.6419 | val loss: 1.6707 | lr: 6.6686e-05 | norm: 1.2645
+------------------- Generation for step 21500 -----------------------
+!
+The bird started to fly up into the sky. It was so happy it could do it. But then it saw a big cloud coming! The cloud was so cold that the cloud had taken away all the animals in the forest.
+The bird was scared and needed help. It called out to the cloud, "Don't be ashamed. I am here with my friends!" The cloud was a kind cloud and knew just what to do. It said, "Don't worry, bird. I will help you find your friends."
+The cloud thought for a moment and decided to help. It flew high up in the sky and came down. The cloud got closer and closer to the bird and its friends. Then, the cloud got scared and
+---------------------------------------------------
+step: 21600 | train loss: 1.6564 | val loss: 1.6709 | lr: 6.5124e-05 | norm: 1.1869
+step: 21800 | train loss: 1.6778 | val loss: 1.6664 | lr: 6.3768e-05 | norm: 1.2262
+step: 22000 | train loss: 1.6652 | val loss: 1.6663 | lr: 6.2618e-05 | norm: 1.1608
+------------------- Generation for step 22000 -----------------------
+!
+The little girl asked, "What is it, Mummy?" Her mom smiled and said, "That is a lovely rock. It's lots of pretty things that are so attractive."
+The little girl was so excited she couldn't wait to start her journey. She knew the rock was very special and wanted to add more.
+
+Once upon a time, there was a boy named Tim. Tim had a toy that was very useful. He loved to play with it all day long.
+One day, Tim went to the park with his mom. He played with his friends at the park. While he was playing, a big, mean dog came. The dog wanted to take the toy. Tim was scared, but he had an
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB, 42.4MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB, 42.4MB/s  
+Uploaded latest_checkpoint.pt
+step: 22200 | train loss: 1.6709 | val loss: 1.6410 | lr: 6.1677e-05 | norm: 1.1641
+step: 22400 | train loss: 1.6568 | val loss: 1.6638 | lr: 6.0944e-05 | norm: 1.0704
+------------------- Generation for step 22500 -----------------------
+! The bird was not scary, but it was happy and stayed with the bird. They became good friends, and the bird was never scared of the big red ball again.
+
+Once upon a time, in a big green field, there was a little boy named Tim. Tim was a hard boy who liked to play and have fun with his friends. One sunny day, Tim and his friends went to play in the field.
+While they were playing, Tim heard a loud voice. It was a little bird named Bob. Bob was stuck in a tree. Tim wanted to help Bob get down, but he was scared. He did not know how to find his mom.
+Tim had an idea. He told Bob to fly up and reach
+---------------------------------------------------
+step: 22600 | train loss: 1.6697 | val loss: 1.6699 | lr: 6.0420e-05 | norm: 1.1203
+step: 22800 | train loss: 1.6393 | val loss: 1.6645 | lr: 6.0105e-05 | norm: 1.2235
+step: 22999 | train loss: 1.6646 | val loss: 1.6819 | lr: 6.0000e-05 | norm: 1.5883
+------------------- Generation for step 22999 -----------------------
+! But the tree was too tall for them. They tried and tried, but the tree would not move.
+Then, a small bird came and said, "I know where to find more places!" The bird flew down and pushed the tree. They flew up and up until they found the tree. The tree was happy and said, "Thank you, bird and bird!" The bird and the bird became good friends. They played under the tree every day.
+
+One day, a little girl named Lucy went to the beach with her mom. The sun was shining and the birds were singing. Lucy was very happy.
+As they played at the beach, Lucy's mom called her for dinner. "Lucy, can you please bring some
+---------------------------------------------------
+Processing Files (1 / 1): 100%
+ 1.49GB / 1.49GB,  137MB/s  
+New Data Upload: 100%
+ 1.49GB / 1.49GB,  137MB/s  
+Uploaded latest_checkpoint.pt
